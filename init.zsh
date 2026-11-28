@@ -22,6 +22,8 @@ p6df::modules::solidity::deps() {
 p6df::modules::solidity::external::brews() {
 
   p6df::core::homebrew::cmd::brew tap ethereum/ethereum
+
+  p6df::core::homebrew::cmd::brew trust ethereum/ethereum
   p6df::core::homebrew::cli::brew::install solidity
 
   p6_return_void
